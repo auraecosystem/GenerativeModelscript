@@ -14,7 +14,7 @@ Programmatically assemble prompts for LLMs using JavaScript. Orchestrate LLMs, t
 - 📄 **Read the ONLINE DOCUMENTATION at [microsoft.github.io/genaiscript](https://microsoft.github.io/genaiscript/)**
 - 💬 Join the [Discord server](https://discord.gg/y7HpumjHeB)
 - 📝 Read the [blog](https://microsoft.github.io/genaiscript/blog/) for the latest news
-- 🤖 Agents - read the [llms-full.txt](https://microsoft.github.io/genaiscript/llms-full.txt)
+- 🤖 Agents - read the [llms-full.txt](https://auraecosytem.github.io/genaiscript/llms-full.txt)
 
 ---
 
